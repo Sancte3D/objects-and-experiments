@@ -30,7 +30,7 @@ main:focus{outline:none}
 .nav a,.nav button{pointer-events:auto}
 #head.away:not(:focus-within) a,#head.away:not(:focus-within) button{pointer-events:none}
 .brand{position:absolute;width:68px;height:68px;left:50%;top:55px;transform:translate(-50%,-50%);justify-content:center}
-.brand img{width:34px;height:34px;transition:transform .75s var(--lift)}
+.brand img{width:40px;height:40px;transition:transform .28s var(--ease)}
 .brand[aria-current]{cursor:pointer}
 .pill,.glass{position:relative;min-height:32px;justify-content:center;gap:8px;background:rgba(22,22,18,.086);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:0 13px;letter-spacing:.002em;border-radius:99px;white-space:nowrap}
 .pill::after{content:"";position:absolute;inset:-6px 0}
@@ -150,7 +150,7 @@ dialog[open]{animation:appear .5s var(--ease)}
 background:rgba(247,247,244,.5);backdrop-filter:blur(55px);-webkit-backdrop-filter:blur(55px)}
 .pane .brand,.close{position:fixed;z-index:2}
 dialog[data-mode=journal] .brand{background:rgba(248,248,245,.87);border-radius:50%;width:51px;height:51px;backdrop-filter:blur(16px)}
-dialog[data-mode=journal] .brand img{width:29px;height:29px}
+dialog[data-mode=journal] .brand img{width:32px;height:32px}
 .pane .brand{top:35px}
 .close{right:20px;top:20px;min-width:44px;background:rgba(230,230,226,.86)}
 #transient{display:grid;justify-items:center;align-content:center;min-height:100%;padding:118px 28px 80px}
@@ -175,7 +175,7 @@ dialog[data-mode=zoom] #transient{padding:72px 22px 10px}
 .zoom-control .pill{font-size:19px;width:50px}
 @media (hover:hover){
   .pill:not([aria-current]):not([aria-pressed=true]):hover{background:rgba(35,34,27,.22)}
-  .brand:hover img{transform:rotate(90deg)}
+  .brand:hover img{transform:scale(1.06)}
   .tile>a:hover .label,.log-entry:hover .label{background:#fff}
   .tile>a:hover .label svg,.log-entry:hover svg,.related:hover svg,.under:hover svg,.white-link:hover svg{transform:translateX(4px)}
   .frame:hover img,.macro:hover img,.gallery-shot:hover img{transform:scale(1.032)}
@@ -219,7 +219,7 @@ dialog[data-mode=zoom] #transient{padding:72px 22px 10px}
  .nav{height:86px;margin:0 18px}
  .nav .pill{min-height:31px;font-size:12.3px;padding:0 11px}
  .nav .brand{top:43px;width:47px}
- .brand img{width:29px;height:29px}
+ .brand img{width:34px;height:34px}
  .nav .sound{width:34px;padding:0}
  .intro{display:block;padding:clamp(142px,20svh,200px) 0 clamp(80px,11svh,120px);line-height:1.1}
  .intro span{display:block}
